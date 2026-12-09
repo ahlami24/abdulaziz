@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="silver" x1="90" y1="100" x2="300" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="emerald" x1="220" y1="100" x2="430" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34D399"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+
+  <!-- First A -->
+  <path d="M76 410L190 112C194 101 209 101 213 112L327 410"
+        stroke="url(#silver)" stroke-width="27"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M125 284H278"
+        stroke="url(#silver)" stroke-width="24"
+        stroke-linecap="round"/>
+
+  <!-- Second A -->
+  <path d="M185 410L299 112C303 101 318 101 322 112L436 410"
+        stroke="url(#emerald)" stroke-width="27"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M234 284H387"
+        stroke="url(#emerald)" stroke-width="24"
+        stroke-linecap="round"/>
+</svg>
