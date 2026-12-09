@@ -5,12 +5,10 @@ export default function About() {
     <section id="about" className="section" aria-labelledby="about-heading">
       <div className="container about-grid">
         <div>
-          <p className="eyebrow">About</p>
-          <h2 id="about-heading">Software engineering, focused on the backend.</h2>
+          <p className="eyebrow">A little about me</p>
+          <h2 id="about-heading">Building thoughtful software, one system at a time.</h2>
           {about.paragraphs.map((paragraph) => (
-            <p key={paragraph} className="prose">
-              {paragraph}
-            </p>
+            <p key={paragraph} className="prose">{paragraph}</p>
           ))}
         </div>
         <dl className="fact-list">
